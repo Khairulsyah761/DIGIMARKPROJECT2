@@ -1,2 +1,0 @@
-# codeco-tickets
-Tugas
